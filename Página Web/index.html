@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CliniPaís</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CliniPaís</h1>
+  </header>
+
+  <nav class="menu-tabelas">
+    <span>Tabela:</span>
+    <button data-entity="Convenio" class="ativa">Convenio</button>
+    <button data-entity="Especialidade">Especialidade</button>
+    <button data-entity="Paciente">Paciente</button>
+    <button data-entity="Medico">Medico</button>
+    <button data-entity="Consulta">Consulta</button>
+  </nav>
+
+  <main>
+    <form id="form">
+      <input type="hidden" id="edit-id">
+      <div id="fields"></div>
+      <button type="submit" id="btn-submit">Salvar</button>
+      <button type="button" id="btn-cancel" hidden>Cancelar</button>
+    </form>
+
+    <table>
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
